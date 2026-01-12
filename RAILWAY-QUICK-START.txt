@@ -1,0 +1,52 @@
+╔══════════════════════════════════════════════════════════════╗
+║        🚂 PUBLICAR NO RAILWAY - GUIA RÁPIDO                   ║
+╚══════════════════════════════════════════════════════════════╝
+
+✅ PASSO 1: Criar Conta
+   1. Acesse: https://railway.app
+   2. Login com GitHub
+   3. Clique em "New Project"
+
+✅ PASSO 2: Conectar GitHub
+   1. Selecione "Deploy from GitHub repo"
+   2. Escolha seu repositório
+   3. Clique em "Deploy Now"
+
+✅ PASSO 3: Configurar
+   
+   Settings > Build Command:
+   npm install && npm run build
+
+   Settings > Start Command:
+   node server.js
+
+   Variables (adicionar):
+   NODE_ENV = production
+
+✅ PASSO 4: Aguardar
+   Railway faz deploy automaticamente (3-5 minutos)
+
+✅ PASSO 5: Gerar Domínio
+   Settings > Domains > Generate Domain
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 CONFIGURAÇÕES IMPORTANTES:
+
+   Build Command:  npm install && npm run build
+   Start Command:  node server.js
+   NODE_ENV:       production
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🆘 PROBLEMAS?
+
+   • Build failed → Verifique Build Command
+   • App não carrega → Veja logs em Deployments
+   • Erro de módulo → Verifique package.json
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 Guia completo: PUBLICAR-RAILWAY.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
